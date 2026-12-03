@@ -8,10 +8,10 @@
 <a href="https://github.com/dastardlyrat/workflows"><img src="assets/field-station/workflows.png" width="600" alt="Workflows: open the research atlas. Illustrated with a portrait beside a plaster study."></a>
 </td>
 <td width="50%" valign="top">
-<img src="assets/field-station/sensors.png" width="600" alt="Sensors, section preview. A white clay city maquette.">
+<a href="https://github.com/dastardlyrat/LatticeSecurityDashboard"><img src="assets/field-station/sensors.png" width="600" alt="Sensors: open Lattice Security Dashboard. Illustrated with a white clay city maquette."></a>
 </td>
 </tr>
-<tr><td>How the work is built, tested, and documented.</td><td>Observation and instrumentation. Project link pending.</td></tr>
+<tr><td>How the work is built, tested, and documented.</td><td>Read-only Windows observation with Lattice Security Dashboard.</td></tr>
 <tr>
 <td valign="top"><a href="https://github.com/dastardlyrat/lexicon-atlas"><img src="assets/field-station/lexicon-atlas.png" width="600" height="412" alt="Lexicon Atlas: open the repository. Monochrome figure beside a circular maze motif."></a></td>
 <td valign="top"><a href="https://github.com/dastardlyrat/Occult-Box"><img src="assets/field-station/occult-box.png" width="600" height="412" alt="Occult Box: open the repository. Luminous interlocking geometry on a dark optical grid."></a></td>
