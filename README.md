@@ -1,16 +1,22 @@
-## Hi there 👋
+# The Field Station
 
-<!--
-**dastardlyrat/dastardlyrat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![The Field Station. Dastardly Rat research notes, theory, and prototypes.](assets/field-station/station.png)
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/dastardlyrat/workflows"><img src="assets/field-station/workflows.png" width="600" alt="Workflows: open the research atlas. Illustrated with a portrait beside a plaster study."></a>
+</td>
+<td width="50%" valign="top">
+<img src="assets/field-station/sensors.png" width="600" alt="Sensors, section preview. A white clay city maquette.">
+</td>
+</tr>
+<tr><td>How the work is built, tested, and documented.</td><td>Observation and instrumentation. Project link pending.</td></tr>
+<tr>
+<td valign="top"><a href="https://github.com/dastardlyrat/lexicon-atlas"><img src="assets/field-station/lexicon-atlas.png" width="600" height="412" alt="Lexicon Atlas: open the repository. Monochrome figure beside a circular maze motif."></a></td>
+<td valign="top"><a href="https://github.com/dastardlyrat/Occult-Box"><img src="assets/field-station/occult-box.png" width="600" height="412" alt="Occult Box: open the repository. Luminous interlocking geometry on a dark optical grid."></a></td>
+</tr>
+<tr><td>Trace words, senses, and their relations.</td><td>Explore color, light, and depth in ReShade.</td></tr>
+</table>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Theory, studies, and working prototypes. · [Research index](https://dastardlyrat.github.io/research.html)
